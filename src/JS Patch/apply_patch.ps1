@@ -1,5 +1,5 @@
 $appDir = "$env:LOCALAPPDATA\Programs\youtube-music\resources"
-$patchFile = "C:\Tools\ytm-patch\ytm-fullscreen-fix.js"
+$patchFile = ".\ytm-fullscreen-fix.js"
 $marker = "[YTM-FULLSCREEN-QUEUE-PATCH-START]"
 
 if (-not (Test-Path $patchFile)) {
