@@ -2518,22 +2518,3 @@ ytmusic-player[player-ui-state="FULLSCREEN"] #song-image img {
   height: 100% !important;
   object-fit: cover !important;
 }
-
-
-
-/* === Keep Bottom Player Bar Permanently Visible in Fullscreen === */
-ytmusic-app-layout[player-fullscreened] ytmusic-player-bar,
-ytmusic-app-layout[player-fullscreened] #player-bar-background,
-ytmusic-player-bar[player-fullscreened] {
-  opacity: 1 !important;
-  visibility: visible !important;
-  pointer-events: auto !important;
-  transform: translateY(0) !important;
-  transition: none !important;
-  z-index: 999 !important;
-}
-
-/* Give the bottom of the fullscreen layout padding so the queue doesn't overlap the bar */
-ytmusic-app-layout[player-fullscreened] > [slot="player-page"] {
-  padding-bottom: var(--ytmusic-player-bar-height, 72px) !important;
-}
