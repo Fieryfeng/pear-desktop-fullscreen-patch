@@ -1,4 +1,4 @@
-/* To be pasted at the bottom of file Appdata\Local\Programs\youtube-music\resources\dist\renderer\*.js every update */
+/* To be pasted at the bottom of file Appdata\Local\Programs\youtube-music\resources\app.asar\dist\renderer\*.js every update */
 
 window.addEventListener('DOMContentLoaded', () => {
   const styleId = 'ytm-fs-tabs-only';
